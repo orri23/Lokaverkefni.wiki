@@ -1,6 +1,7 @@
 # Lokaskýrsla
 
-#### a. Höfundar: Eysteinn Orri, Stefán Atli, Kristófer Orri
+### a. 
+Höfundar: Eysteinn Orri, Stefán Atli, Kristófer Orri
 
 ### b. 
 Hugmyndin að verkefninu er sú að hafa þjónustu fyrir sumarhús/gistiheimili/hótel sem býður upp á það að notandi sér gildin (Hitastig, raka, gas og alkóhól) í sínu valda húsnæði á vefsíðunni, en til þess verður notandinn að skrá sig inn. Vefsíðan les inn gildi af gasskynjara, hita- og rakaskynjara og alkóhól skynjara. Forritunarmálið að baki viðmótsins er PhP og Arduino. Arduino-inn sendir gögn á PHP síðu sem hendir gögnunum inn á SQL server. Notuð var Digital Ocean vefhýsing fyrir PhP síðuna. 
@@ -17,3 +18,9 @@ SQL gagnagrunnur til þess að geyma gildin.
 PHP til þess að lesa af Arduino tölvunni og henda inn á gagnagrunninn.
 HTML/CSS fyrir notendaviðmót á PHP síðunni.
 Digital Ocean fyrir server hýsingu.
+
+### c.
+### d.
+### e.
+### f.
+### g. 
