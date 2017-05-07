@@ -2,7 +2,8 @@
 
 #### a. Höfundar: Eysteinn Orri, Stefán Atli, Kristófer Orri
 
-### b. Hugmyndin að verkefninu er sú að hafa þjónustu fyrir sumarhús/gistiheimili/hótel sem býður upp á það að notandi sér gildin (Hitastig, raka, gas og alkóhól) í sínu valda húsnæði á vefsíðunni, en til þess verður notandinn að skrá sig inn. Vefsíðan les inn gildi af gasskynjara, hita- og rakaskynjara og alkóhól skynjara. Forritunarmálið að baki viðmótsins er PhP og Arduino. Arduino-inn sendir gögn á PHP síðu sem hendir gögnunum inn á SQL server. Notuð var Digital Ocean vefhýsing fyrir PhP síðuna. 
+### b. 
+Hugmyndin að verkefninu er sú að hafa þjónustu fyrir sumarhús/gistiheimili/hótel sem býður upp á það að notandi sér gildin (Hitastig, raka, gas og alkóhól) í sínu valda húsnæði á vefsíðunni, en til þess verður notandinn að skrá sig inn. Vefsíðan les inn gildi af gasskynjara, hita- og rakaskynjara og alkóhól skynjara. Forritunarmálið að baki viðmótsins er PhP og Arduino. Arduino-inn sendir gögn á PHP síðu sem hendir gögnunum inn á SQL server. Notuð var Digital Ocean vefhýsing fyrir PhP síðuna. 
 
 // Einnig væri hægt að setja upp SMS kerfi ef hitinn á húsinu myndi skyndilega detta niður til þess að koma í veg fyrir frosnar lagnir sem hentar einstaklega vel á Íslandi. Hægt væri að útfæra þetta enn stærra og fara upp í stór fyrirtæki eins og hótel eða gistiheimili út á landi. Til þess að stilla ofna hitann er hugmyndin annað hvort að nota Rasperry Pi sem hýsir python skriftu sem er keyrð í gegnum PHP vefsíðu sem myndi hafa fyrirfram stillt gildi sem keyrir ofnana í x mikinn hita og svo þegar einstaklingurinn fer frá húsinu væri þá hitinn stilltur aftur niður í hitastig sem heldur húsinu/hotelinu/gistiheimilinu í lagi.
 // Viðmót notendans verður vefsíða sem einstaklingur fær aðgang að með notenda og lykilorði. Þar getur notandinn séð yfirlit af öllum skynjurum sem tölvan les af sem væri þá hent í töflu sem væri uppfærð reglulega.
