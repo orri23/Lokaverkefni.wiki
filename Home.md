@@ -46,3 +46,4 @@ Ef lengra væri haldið áfram með notenda viðmótið væri hægt að setja up
 App væri næsta skref líka, það er kannski einfaldast fyrir svona lagað.
 
 ### g. Samantekt
+Tókst ágætlega. Samvinnan/samskiptin fóru fram á facebook en við hittumst einnig í skólanum og unnum hlið við hlið og spáðum og spekúlerðum í þessu.
