@@ -32,6 +32,6 @@ Privacy Policy síðan: Hvernig við hyggjum á að halda upplýsingunum öruggu
 Þar inni gæti notandinn fyrirfram stillt gildi fyrir ofnana sem hann myndi vilja hafa á meðan húsið er í notkun og þegar hann fer úr húsinu. Notandinn hefur svo aðgang að öllum stillingum fyrir aðganginn sinn þar sem hann getur sett upp SMS kerfið fyrir símann sinn, breytt lykilorði að aðgangi sínum og jafnvel sett upp fleiri aðganga fyrir aðra eigendur. 
 Ef hannað fyrir stór fyrirtæki væri nauðsynlegt að setja upp eitthvað kerfi til þess gera við vart ef eitthverjir þjónar detta niður eða skynjarar hætta að virka. 
 Ef lengra væri haldið áfram með notenda viðmótið væri hægt að setja upp betri mobile útgáfu af síðunni þannig að öll gögn væru birt á þeim máta sem myndi henta öllum símum betur, eins og til dæmis skífurit í stað töflu. 
-App væri næsta skref líka, það er kannski best fyrir svona.
+App væri næsta skref líka, það er kannski einfaldast fyrir svona lagað.
 
 ### g. Samantekt
