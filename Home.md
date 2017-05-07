@@ -19,7 +19,17 @@ PHP til þess að lesa af Arduino tölvunni og henda inn á gagnagrunninn.
 HTML/CSS fyrir notendaviðmót á PHP síðunni.
 Digital Ocean fyrir server hýsingu.
 
-### c.
+### c. Stillingar og fleira
+Arduino tölva sem les gildi af skynjurunum.
+SQL gagnagrunnur til þess að geyma gildin.
+PHP til þess að lesa af Arduino tölvunni og henda inn á gagnagrunninn.
+HTML/CSS fyrir notendaviðmót á PHP síðunni.
+Digital Ocean fyrir server hýsingu.
+
+Notandinn þarf að skrá sig inn (Create Account hnappurinn, Sign Up href-ið eða Log In href-ið ef hann hefur aðgang nú þegar) og sitt húsnæði svo að hann fái að sjá gildin, enginn annar möguleiki til þess að sjá upplýsingarnar. 
+Um leið og hann loggar hann þá er honum hent á Account Management eða Profile síðuna sína, og þar sér notandinn allar
+upplýsingarnar sínar. Svo eru flipar efst til hægri. Í Your sensors flipanum sér maður nýjustu gildi, ef þú scrollar þá sérðu eldri gildi. í Register a house flipanum getur þú skráð inn nýtt húsnæði til þess að fylgjast með. Account management er þar sem maður byrjar þegar þú loggar inn, profile-inn. Log Out takki er svo í endanum. 
+
 ### d.
 ### e.
 ### f.
